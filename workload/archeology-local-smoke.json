@@ -1,0 +1,11 @@
+[
+  {
+    "id": "archeology-easy-6",
+    "query": "What city contained in both the southern and western hemispheres has the highest population?",
+    "answer": "São Paulo",
+    "answer_type": "string_exact",
+    "runtime": 0.1,
+    "data_sources": ["worldcities.csv"],
+    "subtasks": []
+  }
+]
